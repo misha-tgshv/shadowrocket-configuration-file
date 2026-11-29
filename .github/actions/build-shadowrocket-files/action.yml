@@ -1,0 +1,20 @@
+name: Build Shadowrocket files
+description: Generate routing rules, scripts, modules, and configuration profiles.
+runs:
+  using: composite
+  steps:
+    - name: Генерируем правила в каталоге rules/
+      shell: bash -e {0}
+      run: ./tools/build-rules.sh
+
+    - name: Генерируем скрипты в каталоге scripts/
+      shell: bash -e {0}
+      run: ./tools/build-scripts.sh
+
+    - name: Генерируем модули в каталоге modules/
+      shell: bash -e {0}
+      run: ./tools/build-modules.sh
+
+    - name: Генерируем конфигурации Shadowrocket в каталоге conf/
+      shell: bash -e {0}
+      run: BUILD_TIMING=false ./tools/build-conf.sh
