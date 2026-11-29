@@ -1,9 +1,9 @@
 # NAME: domains_geo_detect.list
 # AUTHOR: misha-tgshv
 # REPO: https://github.com/misha-tgshv/shadowrocket-configuration-file
-# UPDATED: 2026-11-28 08:34:26 MSK
+# UPDATED: 2026-11-29 07:41:23 MSK
 # SOURCE: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-ip-geo-detect.list
-# Количество доменов: 1643
+# Количество доменов: 1663
 DOMAIN-SUFFIX,1ip.fr
 DOMAIN-SUFFIX,1ip.io
 DOMAIN-SUFFIX,1ip.it
@@ -233,7 +233,6 @@ DOMAIN-SUFFIX,geoip.co.uk
 DOMAIN-SUFFIX,geoip.com
 DOMAIN-SUFFIX,geoip.hu
 DOMAIN-SUFFIX,geoip.junglefrog.com
-DOMAIN-SUFFIX,geoip.nekudo.com
 DOMAIN-SUFFIX,geoip.online
 DOMAIN-SUFFIX,geoip.pandascore.co
 DOMAIN-SUFFIX,geoip.pw
@@ -248,6 +247,7 @@ DOMAIN-SUFFIX,geoipy.com
 DOMAIN-SUFFIX,geojs.io
 DOMAIN-SUFFIX,geolocation-db.com
 DOMAIN-SUFFIX,geolocation.com
+DOMAIN-SUFFIX,geomyip.com
 DOMAIN-SUFFIX,geoplugin.com
 DOMAIN-SUFFIX,geoplugin.net
 DOMAIN-SUFFIX,get-ipv4.com
@@ -432,8 +432,10 @@ DOMAIN-SUFFIX,ip-tracker.net
 DOMAIN-SUFFIX,ip-tracker.org
 DOMAIN-SUFFIX,ip-trap.com
 DOMAIN-SUFFIX,ip.3322.net
+DOMAIN-SUFFIX,ip.admin.io.vn
 DOMAIN-SUFFIX,ip.anoxinon.de
 DOMAIN-SUFFIX,ip.anysrc.net
+DOMAIN-SUFFIX,ip.api.skk.moe
 DOMAIN-SUFFIX,ip.app
 DOMAIN-SUFFIX,ip.cc
 DOMAIN-SUFFIX,ip.changeip.com
@@ -487,6 +489,7 @@ DOMAIN-SUFFIX,ip.spacecom.cc
 DOMAIN-SUFFIX,ip.sy
 DOMAIN-SUFFIX,ip.taobao.com
 DOMAIN-SUFFIX,ip.telecom24.link
+DOMAIN-SUFFIX,ip.teoh.io
 DOMAIN-SUFFIX,ip.tl
 DOMAIN-SUFFIX,ip.tyk.nu
 DOMAIN-SUFFIX,ip.urls.is
@@ -549,6 +552,7 @@ DOMAIN-SUFFIX,ip4.tw
 DOMAIN-SUFFIX,ip4.uz
 DOMAIN-SUFFIX,ip4only.me
 DOMAIN-SUFFIX,ip6.8n1.org
+DOMAIN-SUFFIX,ip6.admin.io.vn
 DOMAIN-SUFFIX,ip6.anysrc.net
 DOMAIN-SUFFIX,ip6.biz
 DOMAIN-SUFFIX,ip6.ch
@@ -923,6 +927,7 @@ DOMAIN-SUFFIX,ipsee.cn
 DOMAIN-SUFFIX,ipsee.io
 DOMAIN-SUFFIX,ipshow.de
 DOMAIN-SUFFIX,ipshow.me
+DOMAIN-SUFFIX,ipshu.com
 DOMAIN-SUFFIX,ipsimple.org
 DOMAIN-SUFFIX,ipsnapshot.com
 DOMAIN-SUFFIX,ipsorgu.com
@@ -960,6 +965,7 @@ DOMAIN-SUFFIX,ipv4.se
 DOMAIN-SUFFIX,ipv4.whatismyip.akamai.com
 DOMAIN-SUFFIX,ipv6-check-perf.radar.cloudflare.com
 DOMAIN-SUFFIX,ipv6-internet.yandex.net
+DOMAIN-SUFFIX,ipv6-ip.hetzner.com
 DOMAIN-SUFFIX,ipv6.ddnspod.com
 DOMAIN-SUFFIX,ipv6.gg
 DOMAIN-SUFFIX,ipv6.internet.yandex.net
@@ -987,8 +993,10 @@ DOMAIN-SUFFIX,ipw.cn
 DOMAIN-SUFFIX,ipwhitelist.dev
 DOMAIN-SUFFIX,ipwho.am
 DOMAIN-SUFFIX,ipwho.de
+DOMAIN-SUFFIX,ipwho.io
 DOMAIN-SUFFIX,ipwho.is
 DOMAIN-SUFFIX,ipwho.net
+DOMAIN-SUFFIX,ipwho.org
 DOMAIN-SUFFIX,ipwhois.app
 DOMAIN-SUFFIX,ipwhois.info
 DOMAIN-SUFFIX,ipwhois.io
@@ -1171,9 +1179,11 @@ DOMAIN-SUFFIX,myaddress.net
 DOMAIN-SUFFIX,myaddress.network
 DOMAIN-SUFFIX,myexternalip.com
 DOMAIN-SUFFIX,myip.ae
+DOMAIN-SUFFIX,myip.ai
 DOMAIN-SUFFIX,myip.al
 DOMAIN-SUFFIX,myip.at
 DOMAIN-SUFFIX,myip.baze.si
+DOMAIN-SUFFIX,myip.bg
 DOMAIN-SUFFIX,myip.by
 DOMAIN-SUFFIX,myip.casa
 DOMAIN-SUFFIX,myip.ch
@@ -1181,6 +1191,7 @@ DOMAIN-SUFFIX,myip.cl
 DOMAIN-SUFFIX,myip.cloud
 DOMAIN-SUFFIX,myip.co.il
 DOMAIN-SUFFIX,myip.com
+DOMAIN-SUFFIX,myip.com.au
 DOMAIN-SUFFIX,myip.com.br
 DOMAIN-SUFFIX,myip.com.tw
 DOMAIN-SUFFIX,myip.com.ua
@@ -1195,6 +1206,7 @@ DOMAIN-SUFFIX,myip.et
 DOMAIN-SUFFIX,myip.eu
 DOMAIN-SUFFIX,myip.expert
 DOMAIN-SUFFIX,myip.fi
+DOMAIN-SUFFIX,myip.foo
 DOMAIN-SUFFIX,myip.ge
 DOMAIN-SUFFIX,myip.happ.su
 DOMAIN-SUFFIX,myip.help
@@ -1223,6 +1235,7 @@ DOMAIN-SUFFIX,myip.mysau.com.au
 DOMAIN-SUFFIX,myip.network
 DOMAIN-SUFFIX,myip.ng
 DOMAIN-SUFFIX,myip.nl
+DOMAIN-SUFFIX,myip.now
 DOMAIN-SUFFIX,myip.omidx.org
 DOMAIN-SUFFIX,myip.one
 DOMAIN-SUFFIX,myip.online.com.kz
@@ -1237,13 +1250,17 @@ DOMAIN-SUFFIX,myip.serverplus.tw
 DOMAIN-SUFFIX,myip.sg
 DOMAIN-SUFFIX,myip.sh
 DOMAIN-SUFFIX,myip.sk
+DOMAIN-SUFFIX,myip.tech
 DOMAIN-SUFFIX,myip.telespex.com
 DOMAIN-SUFFIX,myip.tf
 DOMAIN-SUFFIX,myip.top
 DOMAIN-SUFFIX,myip.uz
 DOMAIN-SUFFIX,myip.valkos.by
 DOMAIN-SUFFIX,myip.vc
+DOMAIN-SUFFIX,myip.world
+DOMAIN-SUFFIX,myip.ws
 DOMAIN-SUFFIX,myip.wtf
+DOMAIN-SUFFIX,myip.xyz
 DOMAIN-SUFFIX,myip.yt
 DOMAIN-SUFFIX,myip.zone
 DOMAIN-SUFFIX,myip4.de
@@ -1304,6 +1321,7 @@ DOMAIN-SUFFIX,mypublicip.com
 DOMAIN-SUFFIX,mypublicip.io
 DOMAIN-SUFFIX,mypublicip.live
 DOMAIN-SUFFIX,mypublicip.net
+DOMAIN-SUFFIX,nekudo.com
 DOMAIN-SUFFIX,nemip.dk
 DOMAIN-SUFFIX,networkdatalabs.com
 DOMAIN-SUFFIX,nexip.online
@@ -1465,6 +1483,7 @@ DOMAIN-SUFFIX,vpnapi.io
 DOMAIN-SUFFIX,vpndetection.io
 DOMAIN-SUFFIX,vpndetection.net
 DOMAIN-SUFFIX,vpng.net
+DOMAIN-SUFFIX,vpnmentor.com
 DOMAIN-SUFFIX,wanip.at
 DOMAIN-SUFFIX,wanip.be
 DOMAIN-SUFFIX,wanip.cc
@@ -1479,6 +1498,7 @@ DOMAIN-SUFFIX,wasistmeineip.net
 DOMAIN-SUFFIX,watisjeipadres.nl
 DOMAIN-SUFFIX,watismijnipadres.net
 DOMAIN-SUFFIX,watismijnipadres.nl
+DOMAIN-SUFFIX,webbrowsertools.com
 DOMAIN-SUFFIX,webrtcleakshield.org
 DOMAIN-SUFFIX,wgetip.com
 DOMAIN-SUFFIX,wgetip.net
