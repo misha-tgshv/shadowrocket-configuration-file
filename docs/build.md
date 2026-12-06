@@ -19,7 +19,7 @@ Composite action `.github/actions/build-shadowrocket-files` вызывает р�
 
 Каждый раннер запускает генераторы из своего каталога в `tools/` последовательно, отдельным процессом `bash -e`, и перезаписывает одноимённые файлы в соответствующем каталоге артефактов. Генераторы `tools/conf/sr_*.sh` используют шаблон `source/General.txt` из рабочей копии.
 
-Тексты генераторов `tools/rules/`, `tools/scripts/` и `tools/modules/` перенесены дословно из шагов `.github/workflows/run.yml` исходного репозитория. Единственное отличие: в `tools/modules/YT-Premium-V1-RU.sh` даты последних изменений передаются через переменные скрипта, а не через `$GITHUB_ENV`. Подробности см. в [YT-Premium-V1-RU.md](../tools/modules/YT-Premium-V1-RU.md).
+Генераторы `tools/rules/`, `tools/scripts/` и `tools/modules/` перенесены из шагов `.github/workflows/run.yml` исходного репозитория. В `tools/modules/YT-Premium-V1-RU.sh` даты последних изменений передаются через переменные скрипта. Подробности см. в [YT-Premium-V1-RU.md](../tools/modules/YT-Premium-V1-RU.md).
 
 ## Сборка через GitHub Actions
 
