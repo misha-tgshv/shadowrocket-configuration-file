@@ -51,7 +51,7 @@
 
 ### Полная сборка в GitHub Actions
 
-Позволяет проверить изменения на Linux-раннере GitHub Actions. Нужны `gh` с выполненным `gh auth login`, `rsync` и `realpath`.
+Позволяет проверить изменения на Linux-раннере GitHub Actions. Нужны `git`, `gh` с выполненным `gh auth login`, `rsync` и `realpath`.
 
 ```bash
 ./tools/build-on-github.sh
