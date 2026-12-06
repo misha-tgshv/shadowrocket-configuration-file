@@ -6,7 +6,7 @@
 
 ## Генератор конфигов
 
-Настройте под себя [конфиг](http://rocket-conf.ru?ref=github) и скачайте его на устройство.
+Настройте под себя конфиг на [rocket-conf.ru](https://rocket-conf.ru?ref=github) и скачайте его на устройство.
 
 ## Готовые конфигурации (конфиги)
 
@@ -38,12 +38,12 @@
 
 - `domains_community.list` — домены сообщества «Про Shadowrocket на русском», включающие универсальные правила для популярных доменов;
 - `domains_banking.list` — список доменов банков и финсервисов с сайта ЦБ РФ;
-- `domains_ipchecker.list` - чекеры, использующиеся в российских приложениях.
+- `domains_ipchecker.list` — чекеры, использующиеся в российских приложениях.
 
 ## Где брать еще списки?
 
 - Использовать популярные от Blackmatrix7. Например, для [ТГ](https://github.com/blackmatrix7/ios_rule_script/blob/master/rule/Shadowrocket/Telegram/README.md);
-- Поискать актуальные в разных форматах на [IPlist](https://iplist.opencck.org/ru/). Для SR подойдет в формате Text;
+- Поискать актуальные в разных форматах на [IPlist](https://iplist.opencck.org/ru/). Для SR подойдет в формате Text.
 
 ## Инструкции и помощь
 
