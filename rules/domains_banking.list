@@ -1,11 +1,12 @@
 # NAME: domains_banking.list
 # AUTHOR: misha-tgshv
 # REPO: https://github.com/misha-tgshv/shadowrocket-configuration-file
-# UPDATED: 2026-12-07 09:17:14 MSK
+# UPDATED: 2026-12-08 12:51:55 MSK
 # SOURCE: https://www.cbr.ru/banking_sector/credit/cowebsites/
-# TOTAL: 1047
+# TOTAL: 1033
 DOMAIN-SUFFIX,1.psbank.ru
 DOMAIN-SUFFIX,13.alfabank.ru
+DOMAIN-SUFFIX,13.alfabank.tv
 DOMAIN-SUFFIX,131.ru
 DOMAIN-SUFFIX,1c.raif.ru
 DOMAIN-SUFFIX,1cb.ru
@@ -194,7 +195,6 @@ DOMAIN-SUFFIX,centrinvest.ru
 DOMAIN-SUFFIX,cfo-front.alfabank.ru
 DOMAIN-SUFFIX,chat.gbo.gazprombank.ru
 DOMAIN-SUFFIX,chat.online.gpb.ru
-DOMAIN-SUFFIX,che.maxi-shopping.ru
 DOMAIN-SUFFIX,chelind.ru
 DOMAIN-SUFFIX,chelindbank.ru
 DOMAIN-SUFFIX,chelindclub.ru
@@ -287,6 +287,7 @@ DOMAIN-SUFFIX,energobank.ru
 DOMAIN-SUFFIX,energotransbank.com
 DOMAIN-SUFFIX,enter.unicredit.ru
 DOMAIN-SUFFIX,envelope.lockobank.ru
+DOMAIN-SUFFIX,equb.finance
 DOMAIN-SUFFIX,er-fin.com
 DOMAIN-SUFFIX,etbank.ru
 DOMAIN-SUFFIX,euroalliance.ru
@@ -424,13 +425,9 @@ DOMAIN-SUFFIX,klookva.ru
 DOMAIN-SUFFIX,km.gift-cards.ru
 DOMAIN-SUFFIX,kmb.ru
 DOMAIN-SUFFIX,kollag.gift-cards.ru
-DOMAIN-SUFFIX,kontur.ru
-DOMAIN-SUFFIX,korona-perevod.com
+DOMAIN-SUFFIX,konturbank.ru
 DOMAIN-SUFFIX,korona.com
 DOMAIN-SUFFIX,koronapay.com
-DOMAIN-SUFFIX,koronapay.ru
-DOMAIN-SUFFIX,koronaperevod.com
-DOMAIN-SUFFIX,koronaperevod.ru
 DOMAIN-SUFFIX,koshelev-bank.ru
 DOMAIN-SUFFIX,kosmos.gift-cards.ru
 DOMAIN-SUFFIX,kpk-korona.ru
@@ -633,7 +630,7 @@ DOMAIN-SUFFIX,online.pscb.ru
 DOMAIN-SUFFIX,online.sovcombank.ru
 DOMAIN-SUFFIX,onlinecredit.ru
 DOMAIN-SUFFIX,open.capitalkredit.ru
-DOMAIN-SUFFIX,open.kontur.ru
+DOMAIN-SUFFIX,open.konturbank.ru
 DOMAIN-SUFFIX,open.ru
 DOMAIN-SUFFIX,openapi.raif.ru
 DOMAIN-SUFFIX,opros.sberbank.ru
@@ -661,14 +658,6 @@ DOMAIN-SUFFIX,paymenttechno.ru
 DOMAIN-SUFFIX,pb.vtb.ru
 DOMAIN-SUFFIX,pearl.gift-cards.ru
 DOMAIN-SUFFIX,people.sovcombank.ru
-DOMAIN-SUFFIX,perevod-korona.biz
-DOMAIN-SUFFIX,perevod-korona.info
-DOMAIN-SUFFIX,perevod-korona.org
-DOMAIN-SUFFIX,perevod-korona.pro
-DOMAIN-SUFFIX,perevod-korona.ru
-DOMAIN-SUFFIX,perevod-korona.su
-DOMAIN-SUFFIX,perevodkorona.com
-DOMAIN-SUFFIX,perevodkorona.ru
 DOMAIN-SUFFIX,perm-planeta-my.gift-cards.ru
 DOMAIN-SUFFIX,perm.planeta-mall.ru
 DOMAIN-SUFFIX,pervbank.ru
@@ -703,6 +692,7 @@ DOMAIN-SUFFIX,profilbank.ru
 DOMAIN-SUFFIX,profit.akbars.ru
 DOMAIN-SUFFIX,promo.crediteurope.ru
 DOMAIN-SUFFIX,promo.kk.bank
+DOMAIN-SUFFIX,promo.konturbank.ru
 DOMAIN-SUFFIX,promo.norvikbank.ru
 DOMAIN-SUFFIX,promo.sber.ru
 DOMAIN-SUFFIX,promo.slbank.ru
@@ -907,7 +897,6 @@ DOMAIN-SUFFIX,trkplazma.gift-cards.ru
 DOMAIN-SUFFIX,trust.ru
 DOMAIN-SUFFIX,tsbnk.ru
 DOMAIN-SUFFIX,tsumkirov.gift-cards.ru
-DOMAIN-SUFFIX,tula.maxi-shopping.ru
 DOMAIN-SUFFIX,tvoe.delo.ru
 DOMAIN-SUFFIX,ubi.ccb.ru
 DOMAIN-SUFFIX,ubi.icbcmoscow.ru
@@ -1006,7 +995,6 @@ DOMAIN-SUFFIX,xn--80ab0acoo.xn--p1ai # ркбанк.рф
 DOMAIN-SUFFIX,xn--80ab2aant.xn--p1ai # банкрк.рф
 DOMAIN-SUFFIX,xn--80abclbyjxftaheo.xn--p1ai # северстройбанк.рф
 DOMAIN-SUFFIX,xn--80abcykcpfdu.xn--p1ai # норвикбанк.рф
-DOMAIN-SUFFIX,xn--80abi0aocbndh.xn--p1ai # росдорбанк.рф
 DOMAIN-SUFFIX,xn--80abidppcrd6g.xn--p1ai # челиндбанк.рф
 DOMAIN-SUFFIX,xn--80abkdocegchudk7aiqk6fud.xn--p1ai # банкстоличныйкредит.рф
 DOMAIN-SUFFIX,xn--80abkdqhcx2axc.xn--p1ai # кубанкредит.рф
@@ -1020,7 +1008,6 @@ DOMAIN-SUFFIX,xn--80ajijsfw.xn--p1ai # ипотека.рф
 DOMAIN-SUFFIX,xn--80atbkdbppdcuz.xn--p1ai # хочуконтракт.рф
 DOMAIN-SUFFIX,xn--90a4aaz.xn--p1ai # чбрр.рф
 DOMAIN-SUFFIX,xn--90ab2c.xn--p1ai # втб.рф
-DOMAIN-SUFFIX,xn--90af9a.xn--p1ai # рдб.рф
 DOMAIN-SUFFIX,xn--90agclcdedgvi3agok6e7c.xn--p1ai # кбстоличныйкредит.рф
 DOMAIN-SUFFIX,xn--90arf.xn--p1ai # мкб.рф
 DOMAIN-SUFFIX,xn--b1acdqftdebb.xn--80abcykcpfdu.xn--p1ai # новогодний.норвикбанк.рф
@@ -1050,4 +1037,3 @@ DOMAIN-SUFFIX,zero.cmrbank.ru
 DOMAIN-SUFFIX,zeroclient.cmrbank.ru
 DOMAIN-SUFFIX,zhivagobank.ru
 DOMAIN-SUFFIX,ziraatbank.ru
-DOMAIN-SUFFIX,zolotayakorona.ru
