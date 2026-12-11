@@ -11,7 +11,7 @@
 <details>
 <summary>Подробнее</summary>
 
-- `source/General.txt` — общий шаблон для файлов `conf/`.
+- `source/general-template.conf` — общий шаблон для файлов `conf/`.
 - `tools/` — логика сборки.
   - `tools/conf/` — генераторы для файлов `conf/`.
   - `tools/rules/`, `tools/scripts/`, `tools/modules/` — генераторы файлов для `rules/`, `scripts/` и `modules/`.
@@ -51,7 +51,7 @@
 
 ### Полная сборка в GitHub Actions
 
-Позволяет проверить изменения на Linux-раннере GitHub Actions. Нужны `gh` с выполненным `gh auth login`, `rsync` и `realpath`.
+Позволяет проверить изменения на Linux-раннере GitHub Actions. Нужны `git`, `gh` с выполненным `gh auth login`, `rsync` и `realpath`.
 
 ```bash
 ./tools/build-on-github.sh

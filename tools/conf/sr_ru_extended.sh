@@ -1,5 +1,5 @@
 CONFNAME="sr_ru_extended.conf"
-cp source/General.txt conf/General.tmp
+cp source/general-template.conf conf/General.tmp
 
 # Удаляем строку update-url, если она там есть
 sed -i '/^update-url =/d' conf/General.tmp
