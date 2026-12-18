@@ -8,7 +8,7 @@ echo "# AUTHOR: misha-tgshv" >> rules/domains_refilter.list
 echo "# REPO: https://github.com/misha-tgshv/shadowrocket-configuration-file" >> rules/domains_refilter.list
 echo "# UPDATED: $(TZ='Europe/Moscow' date '+%Y-%m-%d %H:%M:%S')" MSK >> rules/domains_refilter.list
 echo "# SOURCE: https://github.com/1andrevich/Re-filter-lists" >> rules/domains_refilter.list
-sed 's/^/DOMAIN-SUFFIX,/g' temp3.txt | tee domaintmp
+sed 's/^/DOMAIN-SUFFIX,/g' temp3.txt > domaintmp
 wc -l < domaintmp | awk '{print "# TOTAL:", $1}' >> rules/domains_refilter.list
 cat domaintmp >> rules/domains_refilter.list
 rm domaintmp temp3.txt

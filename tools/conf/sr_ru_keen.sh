@@ -1,5 +1,5 @@
 CONFNAME="sr_ru_keen.conf"
-cp source/General.txt conf/General.tmp
+cp source/general-template.conf conf/General.tmp
 sed -i "s|^update-url =.*|update-url = https://cdn.jsdelivr.net/gh/misha-tgshv/shadowrocket-configuration-file@main/conf/${CONFNAME}|" conf/General.tmp
 
 {
